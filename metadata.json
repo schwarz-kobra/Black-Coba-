@@ -1,0 +1,6 @@
+{
+  "name": "GAMERGRID - LS25 Mods & Roblox Codes Portal",
+  "description": "Modern gaming portal for Farming Simulator 25 (LS25) mods, guides, and Roblox scripts & codes with submission and moderation system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
